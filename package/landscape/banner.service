@@ -1,0 +1,12 @@
+[Unit]
+Description=Landscape Router Boot Banner
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/libexec/landscape/show-banner.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

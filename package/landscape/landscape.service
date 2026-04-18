@@ -1,0 +1,14 @@
+[Unit]
+Description=Landscape Router Webserver
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+ExecStart=/root/landscape-webserver
+Restart=always
+WorkingDirectory=/root
+Environment=LANDSCAPE_HOME=/root/.landscape-router
+Environment=RUST_BACKTRACE=1
+
+[Install]
+WantedBy=multi-user.target
