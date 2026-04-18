@@ -1,0 +1,10 @@
+# Buildroot local build state
+.config
+.config.old
+..config.tmp
+output/
+dl/
+
+# Local editor / OS noise
+.DS_Store
+Thumbs.db

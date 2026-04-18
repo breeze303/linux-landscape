@@ -1,0 +1,12 @@
+config BR2_PACKAGE_LANDSCAPE
+	bool "landscape"
+	depends on BR2_INIT_SYSTEMD
+	depends on BR2_x86_64
+	select BR2_PACKAGE_ELFUTILS
+	help
+	  The goal is to easily configure your favorite Linux
+	  distribution as a router using the web UI.
+
+	  Features: IP Config, Flow Control, DNS, NAT (eBPF), Metrics.
+
+	  https://github.com/ThisSeanZhang/landscape
