@@ -1,0 +1,5 @@
+menu "Landscape external packages"
+
+source "$BR2_EXTERNAL_BUILD_LANDSCAPE_PATH/package/landscape/Config.in"
+
+endmenu
